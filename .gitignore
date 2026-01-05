@@ -205,3 +205,27 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --- Custom Rules for NCHU EE Coursework ---
+
+# C++ Compiled Files (防止上傳編譯出的執行檔)
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.out
+
+# MATLAB Generated Files (防止上傳自動備份與編譯檔)
+*.asv
+*.mex*
+*.slxc
+octave-workspace
+# 注意：如果你不希望上傳龐大的數據檔，請把下面這行 # 拿掉
+# *.mat
+
+# IDE Settings (防止上傳 VS Code 個人設定)
+.vscode/
+.idea/
+*.swp
